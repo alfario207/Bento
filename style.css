@@ -1,0 +1,1241 @@
+@media only screen and (max-width: 1440px) {
+body {
+    background-color: #687cf7;
+    margin: 0px;
+    padding: 0px;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+.background {
+    height: 860px;
+    display: flex;
+    /* justify-content: center; */
+    /* align-items: center; */
+    margin: 50px;
+    padding: 30px;
+    font-family: "Comic Sans MS", "Chalkboard SE", cursive;
+}
+
+.border-main-content {
+    display: flex;
+    position: relative;
+    padding: 15px;
+    background-color: #d4d9fa;
+    border-radius: 15px;
+    width: 100%;
+    height: 100%;
+}
+
+.main-content {
+    display: flex;
+    position: relative;
+    background-color: #ffffff;
+    width: 100%;
+    height: auto;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.right {
+    position: relative;;
+    height: auto;
+    width: 70%;
+}
+
+.left {
+    height: auto;
+    width: 30%;
+    margin: 5px;
+}
+
+.profile {
+    margin: 20px;
+}
+
+.profile img {
+    width: 200px;
+    height: 200px;
+    margin: 20px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.profile-text {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 15px;
+    margin: 10px;
+}
+
+.countainer1 {
+    display: flex;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 220px;
+}
+
+.border-instagram {
+    padding: 15px;
+    margin: 20px;
+    width: 125px;
+    height: 125px;
+    border-radius: 20px;
+    background-color: #ff006a36;
+    box-shadow: rgba(0, 0, 0, 0.35) 5px 5px 5px;
+    transition: 0.2s ease;
+}
+
+.border-instagram:hover {
+    background-color: #ff006a67;
+    transform: scale(1.1);
+}
+
+.icon-instagram {
+    width: 20px;
+    height: auto;
+}
+
+.follow-instagram {
+    margin: auto;
+    display: flex;
+    width: auto;
+    height: auto;
+    justify-content: center;
+    background-color: #FF0069;
+    border-radius: 50px;
+    cursor: pointer;
+    color:white;
+}
+
+.border-twitter {
+    padding: 15px;
+    margin: 20px;
+    width: 125px;
+    height: 125px;
+    border-radius: 20px;
+    background-color: #00000036;
+    box-shadow: rgba(0, 0, 0, 0.35) 5px 5px 5px;
+    transition: 0.2s ease;
+}
+
+.border-twitter:hover {
+    background-color: #00000067;
+    transform: scale(1.1);
+}
+
+.icon-twitter {
+    width: 20px;
+    height: auto;
+}
+
+.follow-twitter {
+    margin: auto;
+    display: flex;
+    width: auto;
+    height: auto;
+    justify-content: center;
+    background-color: #000000;
+    border-radius: 50px;
+    cursor: pointer;
+    color: white;
+}
+
+.border-youtube {
+    padding: 15px;
+    margin: 20px;
+    width: 125px;
+    height: 125px;
+    border-radius: 20px;
+    background-color: #ff000036;
+    box-shadow: rgba(0, 0, 0, 0.35) 5px 5px 5px;
+    transition: 0.2s ease;
+}
+
+.border-youtube:hover {
+    background-color: #ff000067;
+    transform: scale(1.1);
+}
+
+.icon-youtube {
+    width: 20px;
+    height: auto;
+}
+
+.follow-youtube {
+    margin: auto;
+    display: flex;
+    width: auto;
+    height: auto;
+    justify-content: center;
+    background-color: #FF0000;
+    border-radius: 50px;
+    cursor: pointer;
+    color: white;
+}
+
+.border-discord {
+    padding: 15px;
+    margin: 20px;
+    width: 125px;
+    height: 125px;
+    border-radius: 20px;
+    background-color: #5865f236;
+    box-shadow: rgba(0, 0, 0, 0.35) 5px 5px 5px;
+    transition: 0.2s ease;
+}
+
+.border-discord:hover {
+    background-color: #5865f267;
+    transform: scale(1.1);
+}
+
+.icon-discord {
+    width: 20px;
+    height: auto;
+}
+
+.follow-discord {
+    margin: auto;
+    display: flex;
+    width: auto;
+    height: auto;
+    justify-content: center;
+    background-color: #5865F2;
+    border-radius: 50px;
+    cursor: pointer;
+    color: white;
+}
+
+.countainer2 {
+    display: flex;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.img {
+    height: 335px;
+    margin: 20px;
+    border-radius: 30px; 
+    object-fit: cover;
+    box-shadow: rgba(0, 0, 0, 0.35) 5px 5px 5px;
+    transition: 0.2s ease;
+}
+
+.img:hover {
+    transform: scale(1.08);
+}
+
+.border-bitcoin {
+    padding: 15px;
+    margin: 20px;
+    width: 125px;
+    height: 125px;
+    border-radius: 20px;
+    background-color: #f7941a36;
+    box-shadow: rgba(0, 0, 0, 0.35) 5px 5px 5px;
+    transition: 0.2s ease;
+}
+
+.border-bitcoin:hover {
+    background-color: #f7941a67;
+    transform: scale(1.1);
+}
+
+.icon-bitcoin {
+    width: 20px;
+    height: auto;
+}
+
+.buy-bitcoin {
+    margin: auto;
+    display: flex;
+    width: auto;
+    height: auto;
+    justify-content: center;
+    border-radius: 50px;
+    background-color: #F7931A;
+    cursor: pointer;
+    color: white;
+}
+
+.border-github {
+    padding: 15px;
+    margin: 20px;
+    width: 125px;
+    height: 125px;
+    border-radius: 20px;
+    background-color: #18171736;
+    box-shadow: rgba(0, 0, 0, 0.35) 5px 5px 5px;
+    transition: 0.2s ease;
+}
+
+.border-github:hover {
+    background-color: #18171767;
+    transform: scale(1.1);
+}
+
+.icon-github {
+    width: 20px;
+    height: auto;
+}
+
+.support-github {
+    margin: auto;
+    display: flex;
+    width: auto;
+    height: auto;
+    justify-content: center;
+    border-radius: 50px;
+    background-color: #181717;
+    cursor: pointer;
+    color: white;
+}
+
+/* .countainer-bitcoingithub {
+    display: flex;
+    flex-direction: column;
+} */
+
+.border-tiktok {
+    display: flex;
+    flex-direction: column;
+    margin: 20px;
+    width: 150px;
+    height: 332px;
+    border-radius: 20px;
+    background-color: #00000036;
+    box-shadow: rgba(0, 0, 0, 0.35) 5px 5px 5px;
+    transition: 0.2s ease;
+}
+
+.border-tiktok:hover {
+    background-color: #00000067;
+}
+
+.icon-tiktok {
+    width: 20px;
+    height: auto;
+    position: absolute;
+    z-index: 9;
+    left: 82%;
+    top: 14%;
+    transform: translate(-80%, -60%);
+    transition: 0.2s ease;
+}
+
+.follow-tiktok {
+    display: flex;
+    flex-direction: column;
+    width: auto;
+    height: auto;
+    justify-content: center;
+    align-items: center;
+    border-radius: 36px;
+    background-color: #000000;
+    cursor: pointer;
+    color: white;
+    padding: 0px 30px;
+    position: absolute;
+    left: 88%;
+    top: 89.4%;
+    transform: translate(-50%, -80%);
+}
+
+video {
+    object-fit: cover;
+    height: 100vh;
+    border-radius: 20px;
+}
+
+.countainer3 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    margin: 20px;
+    height: 155px;
+    width: 685px;
+    border-radius: 20px;
+    box-shadow: rgba(0, 0, 0, 0.35) 5px 5px 5px;
+    background-color: #50d2c136;
+    transition: 0.2s ease;
+}
+
+.countainer3:hover {
+    background-color: #50d2c167;
+    transform: scale(1.07);
+}
+
+.icon-hype img {
+    width: 30px;
+    height: auto;
+}
+
+.trade-hype {
+    display: flex;
+    /* margin: auto;
+    padding: auto;
+    width: auto;
+    height: auto; */
+    justify-content: center;
+    background-color: #50d2c1;
+    border-radius: 50px;
+    color: white;
+    cursor: pointer;
+}
+
+.img1 img {
+    width: 210px;
+    height: auto;
+    margin: 15px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.img2 img {
+    width: 280px;
+    height: auto;
+    margin: 15px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.video {
+    object-fit: cover;
+    width: auto;
+    height: 260px;
+    background-color: gray;
+}
+}
+
+@media only screen and (max-width: 1024px) {
+    body {
+    background-color: #687cf7;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+.background {
+    margin: 20px;
+    padding: 50px;
+    width: 100vw;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    font-family: "Comic Sans MS", "Chalkboard SE", cursive;
+}
+
+.border-main-content {
+    display: flex;
+    padding: 15px;
+    background-color: #d4d9fa;
+    border-radius: 15px;
+    width: 110vw;
+    height: 100%;
+}
+
+.main-content {
+    display: flex;
+    background-color: #ffffff;
+    padding: 15px;
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}
+
+.right {
+    width: 100%;
+}
+
+.left {
+    width: 40%;
+}
+
+.profile {
+    margin: 20px;
+    width: 80%;
+    height: 80%;
+}
+
+.profile img {
+    width: 150px;
+    height: 150px;
+    margin: 20px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.profile-text {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 15px;
+    margin: 10px;
+}
+
+.countainer1 {
+    display: flex;
+    width: 100%;
+    height: 220px;
+}
+
+.border-instagram {
+    padding: 15px;
+    margin: 20px;
+    width: 130px;
+    height: 130px;
+    border-radius: 15px;
+    background-color: #ff006a36;
+    box-shadow: rgba(0, 0, 0, 0.35) 5px 5px 5px;
+    transition: 0.2s ease;
+}
+
+.border-instagram:hover {
+    background-color: #ff006a67;
+    transform: scale(1.1);
+}
+
+.icon-instagram {
+    width: 20px;
+    height: auto;
+}
+
+.follow-instagram {
+    margin: auto;
+    display: flex;
+    width: auto;
+    height: auto;
+    justify-content: center;
+    background-color: #FF0069;
+    border-radius: 50px;
+    cursor: pointer;
+    color:white;
+}
+
+.border-twitter {
+    padding: 15px;
+    margin: 20px;
+    width: 130px;
+    height: 130px;
+    border-radius: 20px;
+    background-color: #00000036;
+    box-shadow: rgba(0, 0, 0, 0.35) 5px 5px 5px;
+    transition: 0.2s ease;
+}
+
+.border-twitter:hover {
+    background-color: #00000067;
+    transform: scale(1.1);
+}
+
+.icon-twitter {
+    width: 20px;
+    height: auto;
+}
+
+.follow-twitter {
+    margin: auto;
+    display: flex;
+    width: auto;
+    height: auto;
+    justify-content: center;
+    background-color: #000000;
+    border-radius: 50px;
+    cursor: pointer;
+    color: white;
+}
+
+.border-youtube {
+    padding: 15px;
+    margin: 20px;
+    width: 130px;
+    height: 130px;
+    border-radius: 20px;
+    background-color: #ff000036;
+    box-shadow: rgba(0, 0, 0, 0.35) 5px 5px 5px;
+    transition: 0.2s ease;
+}
+
+.border-youtube:hover {
+    background-color: #ff000067;
+    transform: scale(1.1);
+}
+
+.icon-youtube {
+    width: 20px;
+    height: auto;
+}
+
+.follow-youtube {
+    margin: auto;
+    display: flex;
+    width: auto;
+    height: auto;
+    justify-content: center;
+    background-color: #FF0000;
+    border-radius: 50px;
+    cursor: pointer;
+    color: white;
+}
+
+.border-discord {
+    padding: 15px;
+    margin: 20px;
+    width: 130px;
+    height: 130px;
+    border-radius: 20px;
+    background-color: #5865f236;
+    box-shadow: rgba(0, 0, 0, 0.35) 5px 5px 5px;
+    transition: 0.2s ease;
+}
+
+.border-discord:hover {
+    background-color: #5865f267;
+    transform: scale(1.1);
+}
+
+.icon-discord {
+    width: 20px;
+    height: auto;
+}
+
+.follow-discord {
+    margin: auto;
+    display: flex;
+    width: auto;
+    height: auto;
+    justify-content: center;
+    background-color: #5865F2;
+    border-radius: 50px;
+    cursor: pointer;
+    color: white;
+}
+
+.countainer2 {
+    display: flex;
+    width: auto;
+    height: auto;
+}
+
+.img {
+    height: 360px;
+    width: 360px;
+    margin: 20px;
+    border-radius: 30px; 
+    object-fit: cover;
+    box-shadow: rgba(0, 0, 0, 0.35) 5px 5px 5px;
+    transition: 0.2s ease;
+}
+
+.img:hover {
+    transform: scale(1.08);
+}
+
+.border-bitcoin {
+    padding: 15px;
+    margin: 20px;
+    width: 130px;
+    height: 130px;
+    border-radius: 20px;
+    background-color: #f7941a36;
+    box-shadow: rgba(0, 0, 0, 0.35) 5px 5px 5px;
+    transition: 0.2s ease;
+}
+
+.border-bitcoin:hover {
+    background-color: #f7941a67;
+    transform: scale(1.1);
+}
+
+.icon-bitcoin {
+    width: 20px;
+    height: auto;
+}
+
+.buy-bitcoin {
+    margin: auto;
+    display: flex;
+    width: auto;
+    height: auto;
+    justify-content: center;
+    border-radius: 50px;
+    background-color: #F7931A;
+    cursor: pointer;
+    color: white;
+}
+
+.border-github {
+    padding: 15px;
+    margin: 20px;
+    width: 130px;
+    height: 130px;
+    border-radius: 20px;
+    background-color: #18171736;
+    box-shadow: rgba(0, 0, 0, 0.35) 5px 5px 5px;
+    transition: 0.2s ease;
+}
+
+.border-github:hover {
+    background-color: #18171767;
+    transform: scale(1.1);
+}
+
+.icon-github {
+    width: 20px;
+    height: auto;
+}
+
+.support-github {
+    margin: auto;
+    display: flex;
+    width: auto;
+    height: auto;
+    justify-content: center;
+    border-radius: 50px;
+    background-color: #181717;
+    cursor: pointer;
+    color: white;
+}
+
+.countainer-bitcoingithub {
+    display: flex;
+    flex-direction: column;
+}
+
+.border-tiktok {
+    display: flex;
+    flex-direction: column;
+    margin: 20px;
+    width: 160px;
+    height: 360px;
+    border-radius: 20px;
+    background-color: #00000036;
+    box-shadow: rgba(0, 0, 0, 0.35) 5px 5px 5px;
+    transition: 0.2s ease;
+}
+
+.border-tiktok:hover {
+    background-color: #00000067;
+}
+
+.icon-tiktok {
+    width: 30px;
+    height: auto;
+    position: absolute;
+    z-index: 9;
+    left: 79%;
+    top: 67%;
+    transform: translate(-80%, -60%);
+    transition: 0.2s ease;
+}
+
+.follow-tiktok {
+    display: flex;
+    flex-direction: column;
+    width: auto;
+    height: auto;
+    justify-content: center;
+    align-items: center;
+    border-radius: 36px;
+    background-color: #000000;
+    cursor: pointer;
+    color: white;
+    padding: 0px 30px;
+    position: absolute;
+    left: 83.5%;
+    top: 125%;
+    transform: translate(-50%, -80%);
+}
+
+video {
+    object-fit: cover;
+    height: 100vh;
+    border-radius: 20px;
+}
+
+.countainer3 {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 15px;
+    margin: 20px;
+    height: 150px;
+    width: auto;
+    border-radius: 20px;
+    box-shadow: rgba(0, 0, 0, 0.35) 5px 5px 5px;
+    background-color: #50d2c136;
+    transition: 0.2s ease;
+}
+
+.countainer3:hover {
+    background-color: #50d2c167;
+    transform: scale(1.07);
+}
+
+.icon-hype img {
+    width: 40px;
+    height: auto;
+}
+
+.trade-hype {
+    display: flex;
+    margin: auto;
+    padding: auto;
+    width: auto;
+    height: auto;
+    justify-content: center;
+    background-color: #50d2c1;
+    border-radius: 50px;
+    color: white;
+    cursor: pointer;
+}
+
+.left-hype {
+    background-color: gray;
+    width: auto;
+    height: auto;
+    margin: 20px;
+    padding: 15px;
+}
+
+.img1 img {
+    width: 220px;
+    height: auto;
+    margin: 20px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.img2 img {
+    width: 300px;
+    height: auto;
+    margin: 20px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.video {
+    object-fit: cover;
+    width: auto;
+    height: 260px;
+    background-color: gray;
+}
+}
+
+/* body {
+    width: auto;
+    height: auto;
+    background-color: #687cf7;
+    font-family: "Comic Sans MS", "Chalkboard SE", cursive;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+.background {
+    margin: 20px;
+    padding: 50px;
+    font-family: "Comic Sans MS", "Chalkboard SE", cursive;
+}
+
+.border-main-content {
+    display: flex;
+    padding: 15px;
+    background-color: #d4d9fa;
+    border-radius: 15px;
+    width: auto;
+}
+
+.main-content {
+    display: flex;
+    background-color: #ffffff;
+    padding: 15px;
+    width: auto;
+    height: auto;
+    border-radius: 10px;
+}
+
+.right {
+    height: auto;
+}
+
+.left {
+    height: auto;
+    width: auto;
+    margin: 5px;
+}
+
+.profile {
+    margin: 20px;
+}
+
+.profile img {
+    width: 250px;
+    height: 250px;
+    margin: 20px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.profile-text {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 20px;
+    margin: 10px;
+}
+
+.countainer1 {
+    display: flex;
+    width: auto;
+    height: 220px;
+}
+
+.border-instagram {
+    padding: 15px;
+    margin: 20px;
+    width: 150px;
+    height: 150px;
+    border-radius: 20px;
+    background-color: #ff006a36;
+    box-shadow: rgba(0, 0, 0, 0.35) 5px 5px 5px;
+    transition: 0.2s ease;
+}
+
+.border-instagram:hover {
+    background-color: #ff006a67;
+    transform: scale(1.1);
+}
+
+.icon-instagram {
+    width: 30px;
+    height: auto;
+}
+
+.follow-instagram {
+    margin: auto;
+    display: flex;
+    width: auto;
+    height: auto;
+    justify-content: center;
+    background-color: #FF0069;
+    border-radius: 50px;
+    cursor: pointer;
+    color:white;
+}
+
+.border-twitter {
+    padding: 15px;
+    margin: 20px;
+    width: 150px;
+    height: 150px;
+    border-radius: 20px;
+    background-color: #00000036;
+    box-shadow: rgba(0, 0, 0, 0.35) 5px 5px 5px;
+    transition: 0.2s ease;
+}
+
+.border-twitter:hover {
+    background-color: #00000067;
+    transform: scale(1.1);
+}
+
+.icon-twitter {
+    width: 30px;
+    height: auto;
+}
+
+.follow-twitter {
+    margin: auto;
+    display: flex;
+    width: auto;
+    height: auto;
+    justify-content: center;
+    background-color: #000000;
+    border-radius: 50px;
+    cursor: pointer;
+    color: white;
+}
+
+.border-youtube {
+    padding: 15px;
+    margin: 20px;
+    width: 150px;
+    height: 150px;
+    border-radius: 20px;
+    background-color: #ff000036;
+    box-shadow: rgba(0, 0, 0, 0.35) 5px 5px 5px;
+    transition: 0.2s ease;
+}
+
+.border-youtube:hover {
+    background-color: #ff000067;
+    transform: scale(1.1);
+}
+
+.icon-youtube {
+    width: 30px;
+    height: auto;
+}
+
+.follow-youtube {
+    margin: auto;
+    display: flex;
+    width: auto;
+    height: auto;
+    justify-content: center;
+    background-color: #FF0000;
+    border-radius: 50px;
+    cursor: pointer;
+    color: white;
+}
+
+.border-discord {
+    padding: 15px;
+    margin: 20px;
+    width: 150px;
+    height: 150px;
+    border-radius: 20px;
+    background-color: #5865f236;
+    box-shadow: rgba(0, 0, 0, 0.35) 5px 5px 5px;
+    transition: 0.2s ease;
+}
+
+.border-discord:hover {
+    background-color: #5865f267;
+    transform: scale(1.1);
+}
+
+.icon-discord {
+    width: 30px;
+    height: auto;
+}
+
+.follow-discord {
+    margin: auto;
+    display: flex;
+    width: auto;
+    height: auto;
+    justify-content: center;
+    background-color: #5865F2;
+    border-radius: 50px;
+    cursor: pointer;
+    color: white;
+}
+
+.countainer2 {
+    display: flex;
+    width: auto;
+    height: auto;
+}
+
+.img {
+    height: auto;
+    margin: 20px;
+    border-radius: 30px; 
+    object-fit: cover;
+    box-shadow: rgba(0, 0, 0, 0.35) 5px 5px 5px;
+    transition: 0.2s ease;
+}
+
+.img:hover {
+    transform: scale(1.08);
+}
+
+.border-bitcoin {
+    padding: 15px;
+    margin: 20px;
+    width: 150px;
+    height: 150px;
+    border-radius: 20px;
+    background-color: #f7941a36;
+    box-shadow: rgba(0, 0, 0, 0.35) 5px 5px 5px;
+    transition: 0.2s ease;
+}
+
+.border-bitcoin:hover {
+    background-color: #f7941a67;
+    transform: scale(1.1);
+}
+
+.icon-bitcoin {
+    width: 30px;
+    height: auto;
+}
+
+.buy-bitcoin {
+    margin: auto;
+    display: flex;
+    width: auto;
+    height: auto;
+    justify-content: center;
+    border-radius: 50px;
+    background-color: #F7931A;
+    cursor: pointer;
+    color: white;
+}
+
+.border-github {
+    padding: 15px;
+    margin: 20px;
+    width: 150px;
+    height: 150px;
+    border-radius: 20px;
+    background-color: #18171736;
+    box-shadow: rgba(0, 0, 0, 0.35) 5px 5px 5px;
+    transition: 0.2s ease;
+}
+
+.border-github:hover {
+    background-color: #18171767;
+    transform: scale(1.1);
+}
+
+.icon-github {
+    width: 30px;
+    height: auto;
+}
+
+.support-github {
+    margin: auto;
+    display: flex;
+    width: auto;
+    height: auto;
+    justify-content: center;
+    border-radius: 50px;
+    background-color: #181717;
+    cursor: pointer;
+    color: white;
+}
+
+.countainer-bitcoingithub {
+    display: flex;
+    flex-direction: column;
+}
+
+.border-tiktok {
+    display: flex;
+    flex-direction: column;
+    margin: 20px;
+    width: 181px;
+    height: 400px;
+    border-radius: 20px;
+    background-color: #00000036;
+    box-shadow: rgba(0, 0, 0, 0.35) 5px 5px 5px;
+    transition: 0.2s ease;
+}
+
+.border-tiktok:hover {
+    background-color: #00000067;
+}
+
+.icon-tiktok {
+    width: 30px;
+    height: auto;
+    position: absolute;
+    z-index: 9;
+    left: 79%;
+    top: 67%;
+    transform: translate(-80%, -60%);
+    transition: 0.2s ease;
+}
+
+.follow-tiktok {
+    display: flex;
+    flex-direction: column;
+    width: auto;
+    height: auto;
+    justify-content: center;
+    align-items: center;
+    border-radius: 36px;
+    background-color: #000000;
+    cursor: pointer;
+    color: white;
+    padding: 0px 30px;
+    position: absolute;
+    left: 83.5%;
+    top: 125%;
+    transform: translate(-50%, -80%);
+}
+
+video {
+    object-fit: cover;
+    height: 100vh;
+    border-radius: 20px;
+}
+
+.countainer3 {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 15px;
+    margin: 20px;
+    height: 150px;
+    width: auto;
+    border-radius: 20px;
+    box-shadow: rgba(0, 0, 0, 0.35) 5px 5px 5px;
+    background-color: #50d2c136;
+    transition: 0.2s ease;
+}
+
+.countainer3:hover {
+    background-color: #50d2c167;
+    transform: scale(1.07);
+}
+
+.icon-hype img {
+    width: 40px;
+    height: auto;
+}
+
+.trade-hype {
+    display: flex;
+    margin: auto;
+    padding: auto;
+    width: auto;
+    height: auto;
+    justify-content: center;
+    background-color: #50d2c1;
+    border-radius: 50px;
+    color: white;
+    cursor: pointer;
+}
+
+.left-hype {
+    background-color: gray;
+    width: auto;
+    height: auto;
+    margin: 20px;
+    padding: 15px;
+}
+
+.img1 img {
+    width: 220px;
+    height: auto;
+    margin: 20px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.img2 img {
+    width: 300px;
+    height: auto;
+    margin: 20px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.video {
+    object-fit: cover;
+    width: auto;
+    height: 260px;
+    background-color: gray;
+} */
